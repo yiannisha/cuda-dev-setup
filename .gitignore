@@ -1,0 +1,16 @@
+# build
+build*/
+out/
+.cache/
+
+# vcpkg
+vcpkg_installed/
+external/vcpkg/buildtrees/
+external/vcpkg/packages/
+external/vcpkg/downloads/
+
+# tooling
+compile_commands.json
+.clangd/
+.idea/
+.vscode/
